@@ -1,0 +1,16 @@
+# Thème repris du portfolio (cv/first_app.py) : fond nuit, accents rose / cyan.
+[theme]
+base = "dark"
+primaryColor = "#FF4D8D"
+backgroundColor = "#080A16"
+secondaryBackgroundColor = "#11132A"
+textColor = "#E9E8FF"
+font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+headingFont = "Unbounded:https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&display=swap"
+baseRadius = "12px"
+showWidgetBorder = true
+# Palette validée (daltonisme + contraste) sur le fond #11132A : cyan, rose, ambre
+chartCategoricalColors = ["#139CC0", "#E5407C", "#C98500"]
+
+[server]
+runOnSave = true

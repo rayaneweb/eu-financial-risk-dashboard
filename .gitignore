@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Raw data: recreated by "python -m src.download"
+data/raw/*.gz
+
+# Videos and course material
+*.mp4
+*.pdf

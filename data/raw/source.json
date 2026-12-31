@@ -1,0 +1,8 @@
+{
+  "code": "nasa_10_f_bs",
+  "title": "Financial balance sheets - annual data",
+  "dataset_page": "https://data.europa.eu/data/datasets/anss36kdyylqhmvb8qa2g?locale=en",
+  "api_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nasa_10_f_bs?format=TSV&compressed=true",
+  "downloaded_utc": "2026-11-25T18:19:07+00:00",
+  "bytes": 17052652
+}
