@@ -118,10 +118,14 @@ src/
 data/               Clean dataset and quality report
 ```
 
-## Data source
+## Data sources
 
-Eurostat, [Financial balance sheets – annual data](https://data.europa.eu/data/datasets/anss36kdyylqhmvb8qa2g?locale=en)
-(`nasa_10_f_bs`).
+1. **Financial data:** Eurostat,
+   [Financial balance sheets – annual data](https://data.europa.eu/data/datasets/anss36kdyylqhmvb8qa2g?locale=en)
+   (`nasa_10_f_bs`). All ten indicators are computed from this dataset.
+2. **Alert thresholds:** Eurostat,
+   [Macroeconomic Imbalance Procedure scoreboard](https://ec.europa.eu/eurostat/web/macroeconomic-imbalances-procedure/information-data).
+   It provides the household debt (55% of GDP) and corporate debt (85% of GDP) thresholds.
 
 ## Author
 
